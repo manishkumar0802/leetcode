@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/manishkumar0802/leetcode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/manishkumar0802/leetcode/tree/master/0054-spiral-matrix) |
 | [0075-sort-colors](https://github.com/manishkumar0802/leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/manishkumar0802/leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/manishkumar0802/leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/manishkumar0802/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0118-pascals-triangle](https://github.com/manishkumar0802/leetcode/tree/master/0118-pascals-triangle) |
@@ -139,4 +140,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/manishkumar0802/leetcode/tree/master/0069-sqrtx) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/manishkumar0802/leetcode/tree/master/0078-subsets) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/manishkumar0802/leetcode/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
